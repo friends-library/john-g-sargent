@@ -72,7 +72,7 @@ Her last illness was short but we believe it may be said,
 she was found with her "`lamp trimmed, and her light burning.`"
 Shortly before she expired she was heard to say, "`All things are ready,
 there is nothing in the way.`"
-She died in 1851, aged about 57 year.]
+She died in 1851, aged about 57 years.]
 visited me.
 It was a very agreeable visit.
 She conversed with John Grant as to my future occupation,
@@ -125,7 +125,7 @@ might make manifest all that was displeasing to Him
 whom he desired to serve with the whole heart:]
 
 1838.--2nd month, 1st.--This day I attended a meeting held at No. 24, _faubourg du Roule,_
-were I met Elizabeth Fry, with her husband,
+where I met Elizabeth Fry, with her husband,
 also Josiah Forster and Lydia Irving (E. Fry`'s companion).
 It was a very solemn meeting.
 
@@ -147,7 +147,7 @@ to the Superintendent of the Police granting this request:
 --
 
 [.blurb]
-=== Extract from a letter addressed the 3rd of April, 1838, by the Prefect of the Police, to the Superintendent of the Police of the City of Paris and in particular of the district du Bottle.
+=== Extract from a letter addressed the 3rd of April, 1838, by the Prefect of the Police, to the Superintendent of the Police of the City of Paris and in particular of the district du Roule.
 
 The Minister of the Interior has directed the Prefect of the Police
 to authorize the holding of meetings of the Society of Friends
@@ -378,7 +378,7 @@ In the evening, after taking tea at H. Bath`'s, the bagatelle-board was brought,
 and some played, but I thought best not to join, considering it a loss of time,
 and I think those games where one party performs against another are by no means profitable.
 
-31st.--Arrived at Neath in time for tea, where we found the Burlingham`'s,
+31st.--Arrived at Neath in time for tea, where we found the Burlinghams,
 also William Moyes and daughter.
 Agreeable conversation during tea with Christiana Price.
 We afterwards dropped into silence.
@@ -578,7 +578,7 @@ I feel that I cannot authorize another to do what I would not do myself.
 // lint-disable invalid-characters é
 appear at the _Agréé`'s_ of the _Tribunal de Commerce,_
 to receive 20+++%+++ upon a bill due last month,
-as arranged with on account of suspension of payment.
+as arranged with +++_______+++ on account of suspension of payment.
 I felt no reproach of conscience on retiring from the office of the _Agree;_
 having been preserved, I trust faithful in what was right, not fearing man;
 keeping on my hat, though several others were present, and all uncovered.
@@ -624,9 +624,10 @@ and then himself (the President) also.
 
 // lint-disable invalid-characters é
 I accordingly affirmed thus: _Moi John Grant Sargent un de la Société des Amis, dits Quakers,
-// lint-disable invalid-characters é
-j`'affirme et déclare solennellement, sincérement, et en vérité (or avec vérité)
-que cela m`'est du_ (meaning the sum owing to me) with which he seemed quite satisfied.
+// lint-disable invalid-characters é è
+j`'affirme et déclare solennellement, sincèrement, et en vérité (or avec vérité)
+// lint-disable invalid-characters û
+que cela m`'est dû_ (meaning the sum owing to me) with which he seemed quite satisfied.
 On leaving I told him I was _reconnaissant pour la faveur,_
 acknowledging the favour of their passing by the departure from the usual custom,
 as indeed he was very lenient towards me: he then enquired after my father,
@@ -885,7 +886,7 @@ Sat alone at _faubourg du Roule;_ found my thoughts very troublesome.
 
 22nd.--Reproved a man today at my brickfield for using the name of God,
 or _nom de Dieu_ when angry with the horse; told him I did not like to hear it;
-that it was forbidden by God take his name in vain.
+that it was forbidden by God to take his name in vain.
 
 23rd.--My Heavenly Master continues, I believe, to be very near me,
 and I desire to be more attentive to his voice.
@@ -1112,9 +1113,9 @@ The Divine presence, I trust I may say, overshadowed us.
 George W. Alexander spoke in the way of encouragement to me to a daily waiting upon God;
 he also appeared in supplication for me and for himself.
 Met again in the afternoon at four: a solemn quiet meeting.
-Went with George W. Alexander to the _Hotel du Rhin;_ drank tea with him and John Scobel,
+Went with George W. Alexander to the _Hotel du Rhin;_ drank tea with him and John Scoble,
 and passed a pleasant evening.
-John Scobel and George W. Alexander wished to interest me in the slave cause,
+John Scoble and George W. Alexander wished to interest me in the slave cause,
 in which my great ignorance was manifest.
 I believe these individuals, though much occupied in caring for others,
 are also caring for their own souls.
@@ -1160,7 +1161,7 @@ and even were such the case,
 the impropriety is evident in a desire to appear before men to possess it.
 I trust it may be under a right feeling, my so doing.
 
-9th.--First, day.
+9th.--First-day.
 Went to _Germain-en-Laye,_ accompanied by my father:
 met G. W. Alexander and John Kitching at the train.
 We all sat down together at the _rue des Ursulines_ at about twelve o`'clock.
@@ -1954,7 +1955,7 @@ and serve Him with my whole heart is my sincere desire, and I trust it is my pra
 inward abstraction and quietness of mind,
 it has been brought to my remembrance, that He hath abundantly blessed thy provision,
 and fed thee, and preserved thee all thy life long until now.
-"`What I have had and now have is from the Lord,
+What I have had and now have is from the Lord,
 and O that He may still go with me and bless me in the way that I shall go,
 and make me more and more acquainted with Him, and more and more to love and praise Him!
 
