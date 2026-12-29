@@ -18,7 +18,8 @@
 * J. G. Hayman
 * W. Hodgson
 * J. F. Marsh
-* T. Drewry And I. B. Letters From W. Hodgson and T. Drewry
+* T. Drewry and I. B.
+* Letters From W. Hodgson and T. Drewry
 
 1842+++.+++ 5th Month 15th.--Reached London a little after one
 p.m. Left direct for Kingston and went to meeting there:
@@ -483,7 +484,7 @@ Lord`'s many favours to us his dependent creatures.
 --
 
 [.letter-heading]
-To Priscilla Hickman.
+To Priscilla Rickman.
 
 [.signed-section-context-open]
 Bregsell Farm, 11th of 2nd Month, 1850.
@@ -880,7 +881,7 @@ I saw them go out together, but there was no denunciation after meeting as at Du
 We dined at E. Malcomson`'s between meetings.
 The afternoon meeting was silent.
 One or two of the elders went off,
-but remained and shook hands with John Wilbur and requested to speak to me,
+but +++_______+++ remained and shook hands with John Wilbur and requested to speak to me,
 so we had a little time together.
 He asked me if I had peace in being there.
 I told him yes.
@@ -1145,7 +1146,7 @@ as gone over to the party of the separatists in Ohio, etc.^
 footnote:[Referring to the recognition by London Yearly Meeting, in 1855,
 of the "`smaller body`" in Ohio,
 which seceded upon the refusal of Ohio Yearly Meeting
-to recognize the "`larger body "`in New England;
+to recognize the "`larger body`" in New England;
 which had disowned John Wilbur and dissolved the monthly meeting to which he belonged.]
 Will there be no stand raised against this in your land?
 Will all the sound Friends be satisfied to remain in connection with a
@@ -1440,7 +1441,7 @@ but I have had fresh cause to feel thankful in having yielded
 to apprehended duty in going to meeting this day,
 and can say I have been helped onward to more business thereby,
 through the unexpected encouragement, without solicitation on my part, of two Friends,
-after meeting, to go to for orders,
+after meeting, to go to +++_______+++ for orders,
 and a letter of introduction was given me to the manager there.
 Seek therefore first the Kingdom and the worship and service of our holy Redeemer,
 and truly all things needful may be looked for, according to the promise in Scripture,
@@ -1473,7 +1474,7 @@ that on the Watch-Tower only, and in humility of heart, minding well our steppin
 whether as relates to thought, word, or deed,
 that hereon and herein is our life given us as it were for a prey.
 May we my dear friend, be of this number,
-who are of those whom the Lord says shall be his when He makes up his jewels
+who are of those whom the Lord says shall be his when He makes up his jewels.
 
 [.signed-section-closing]
 With love, your affectionate friend,
@@ -1684,7 +1685,7 @@ Dear Friend,
 
 The views penned by you have somewhat taken hold of my mind.
 I much unite with you in what you point out as the view of your
-mind as to the course which might be right to to take by those
+mind as to the course which might be right to take by those
 who desire to maintain the ancient testimonies of the Society,
 and who cannot go along with those who would change them.
 I have felt as if I could give up to be one of that small
@@ -2620,7 +2621,7 @@ upon them from the Lord as a burden for his backsliding people,
 there will be a feeling of peace doubtless granted in the retrospect.
 
 The day is indeed a dark and cloudy one,
-and well may the query often arise from discouraged hearts, "`Lord by,
+and well may the query often arise from discouraged hearts, "`Lord, by
 whom shall Jacob arise, for he is small?`"
 But through it all, there is a little gleam of hope (what if I venture to say,
 of faith?) that a remnant will yet be enabled to arise from all the rubbish,
@@ -2696,7 +2697,7 @@ and evidencing that He speaks through them.
 Oh!
 I believe the Truth is becoming more and more precious to some,
 even to such as are archers for the Lord their God,
-and that notwithstanding the stout-heartedness of the wise according to to the flesh,
+and that notwithstanding the stout-heartedness of the wise according to the flesh,
 the Lord does enable them to show forth his praise and his power too,
 through some of the little ones; and that there will be a seed to serve Him,
 we need not for one moment doubt, I believe.
@@ -3116,6 +3117,8 @@ With love and earnest desires, I am your friend,
 [.signed-section-signature]
 John G. Sargent.
 
+--
+
 1861+++.+++ 8th Month 25th.--Have felt strengthened and
 comforted in reading today at the _Hotel de Gand,_
 Samuel Rundell`'s [.book-title]#Observations on the Commencement and Progress
@@ -3142,8 +3145,6 @@ Have been again led to speak in the railway carriage to
 one or two passengers on subjects relating to the best life.
 It seems wonderful to me how way has hitherto been made for converse on religious subjects,
 or the one great concern of life, in travelling along as well as in commercial offices.
-
---
 
 [.embedded-content-document.letter]
 --
